@@ -11,6 +11,7 @@
         "服务器可以每天定时写「今日」简报，连接后由它代替桌面版生成。简报与网页对话分别设置模型和密钥。",
         "Nook Web 随你的服务器运行，用手机浏览器打开，可添加到主屏幕。断网时也能查看和修改，联网后再同步。",
         "新增应用锁。设置密码后，可在闲置 1 到 60 分钟后锁定，或只在启动时锁定，快捷窗口也会一起锁住。锁不加密本机数据。",
+        "「镜子」可全屏显示。",
         "Nook Server 只供一个人使用，需要自行部署并配置 HTTPS。桌面版、服务器和网页版的源码都在 GitHub。"
       ]
     },
@@ -23,6 +24,7 @@
         "The server can write the Today brief at a set time each day. When it does, the desktop app shows that brief instead of generating its own. The brief and web chat have separate models and keys.",
         "Nook Web runs from your server. Open it in your phone’s browser and add it to the home screen. You can read and edit offline, then sync when you reconnect.",
         "New app lock. Set a passcode, then lock after 1 to 60 idle minutes or only at launch. The quick window locks too. The lock doesn’t encrypt data on this computer.",
+        "Mirror can now fill the screen.",
         "Nook Server is for one person. You host it yourself and set up HTTPS. Source for the desktop app, server and web app is on GitHub."
       ]
     }

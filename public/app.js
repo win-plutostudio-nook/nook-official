@@ -312,12 +312,14 @@ const released = "2.0.1";
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
 const state = {
-  lang: "zh",
+  lang: firstLang,
   version: "",
   macIntelFallback: "1.2.4",
   total: null,
   platform: null,
   releases: [],
+  // Set once the first screenshot is in, which frees the line for the rest.
+  settled: false,
 };
 
 function atLeast(version, wanted) {
@@ -331,17 +333,6 @@ const copy = () =>
   live("3.0.0")
     ? { ...text[state.lang], ...since3[state.lang] }
     : text[state.lang];
-
-function pickLang() {
-  try {
-    const saved = localStorage.getItem("nook-lang");
-    if (saved === "zh" || saved === "en") return saved;
-  } catch {}
-  const langs = navigator.languages?.length
-    ? navigator.languages
-    : [navigator.language || ""];
-  return langs.some((l) => /^zh\b/i.test(l)) ? "zh" : "en";
-}
 
 async function detect() {
   const ua = navigator.userAgent;
@@ -382,19 +373,8 @@ function renderCount() {
   }
 }
 
-// Each language shows the app in that language. The revision skips day-old caches.
-const shotSrc = (name) =>
-  "/shots/" + name + (state.lang === "en" ? "-en" : "") + ".webp?v=3";
-function setShot(el, name = el.dataset.shot) {
-  el.dataset.shot = name;
-  const attr = el.matches("source") ? "srcset" : "src";
-  const src = shotSrc(name);
-  if (el.getAttribute(attr) !== src) el.setAttribute(attr, src);
-}
-
 function render() {
   const t = copy();
-  const root = document.documentElement;
   root.lang = state.lang === "zh" ? "zh-CN" : "en";
   document.title = t.pageTitle;
   for (const el of $$("[data-i18n]")) el.textContent = t[el.dataset.i18n];
@@ -435,7 +415,8 @@ function render() {
   $("[data-panel-caption]").textContent = t[tab + "Text"];
   const { quick } = $('[data-quick][aria-pressed="true"]').dataset;
   $("[data-quick-note]").textContent = t[quick + "Text"];
-  for (const el of $$("[data-shot]")) setShot(el);
+  for (const el of $$(state.settled ? "[data-shot]" : ".stage [data-shot]"))
+    setShot(el);
   renderCount();
   renderChangelog();
 }
@@ -642,7 +623,6 @@ function setupTabs() {
 }
 
 async function main() {
-  state.lang = pickLang();
   const mac = /Mac OS X|Macintosh/i.test(navigator.userAgent);
   if (!mac) for (const k of $$("[data-mod]")) k.textContent = "Ctrl";
   setupTabs();
@@ -662,17 +642,27 @@ async function main() {
   });
   $("[data-changelog-retry]").addEventListener("click", loadChangelog);
   window.addEventListener("hashchange", showLinkedRelease);
-  loadChangelog();
   const stage = $(".stage");
   const shot = $(".stage img");
+  const arrived = shot.complete
+    ? null
+    : new Promise((r) => {
+        shot.addEventListener("load", r, { once: true });
+        shot.addEventListener("error", r, { once: true });
+      });
   const reveal = () =>
     requestAnimationFrame(() => stage.classList.add("ready"));
-  Promise.all([
-    shot.complete
-      ? null
-      : new Promise((r) => shot.addEventListener("load", r, { once: true })),
-    document.fonts?.ready,
-  ]).then(reveal, reveal);
+  Promise.all([arrived, document.fonts?.ready]).then(reveal, reveal);
+  const settle = () => {
+    if (state.settled) return;
+    state.settled = true;
+    for (const el of $$("[data-shot]")) setShot(el);
+    loadChangelog();
+  };
+  Promise.resolve(arrived).then(settle);
+  // Someone heading further down, or to a linked version, shouldn't wait.
+  if (location.hash || scrollY) settle();
+  else window.addEventListener("scroll", settle, { once: true, passive: true });
   state.platform = await detect();
   render();
   loadRelease();

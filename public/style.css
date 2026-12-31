@@ -1,12 +1,14 @@
 @font-face {
   font-family: Excalifont;
-  src: url(/fonts/Excalifont.woff2) format("woff2");
+  src: url(/fonts/title.woff2) format("woff2");
   font-display: swap;
+  unicode-range: U+0-2FFF;
 }
 @font-face {
   font-family: NookHand;
   src: url(/fonts/hand.woff2) format("woff2");
   font-display: swap;
+  unicode-range: U+3000-9FFF;
 }
 :root {
   --paper: #e8e9e4;
@@ -255,6 +257,9 @@ figcaption {
 }
 .frame img {
   width: 100%;
+}
+html:not(.js) .stage picture {
+  display: none;
 }
 @media (prefers-reduced-motion: no-preference) {
   .js .stage .frame {

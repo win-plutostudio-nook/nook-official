@@ -22,22 +22,9 @@
       property="og:image"
       content="https://nook.plutostudio.win/shots/today.webp"
     />
-    <link
-      rel="preload"
-      href="/fonts/hand.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link
-      rel="preload"
-      href="/shots/today.webp?v=3"
-      as="image"
-      media="(min-width: 641px)"
-    />
-    <link rel="stylesheet" href="/style.css" />
     <script src="/boot.js"></script>
-    <script src="/app.js" defer></script>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer fetchpriority="high"></script>
   </head>
   <body>
     <header class="bar">
@@ -107,18 +94,23 @@
           <picture
             ><source
               media="(max-width: 640px)"
-              srcset="/shots/today-m.webp?v=3"
               width="880"
               height="1040"
               data-shot="today-m" />
             <img
-              src="/shots/today.webp?v=3"
               width="2480"
               height="1596"
               alt=""
               data-shot="today"
               data-i18n-alt="todayAlt"
           /></picture>
+          <noscript
+            ><img
+              src="/shots/today.webp?v=3"
+              width="2480"
+              height="1596"
+              alt="今日页"
+          /></noscript>
         </div>
         <figcaption data-i18n="todayText">
           今明清单、今天的日程、逾期和到期，都在「今日」。AI
