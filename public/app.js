@@ -307,7 +307,7 @@ const since3 = {
 };
 // Assumed live until the manifest answers. Newer features and notes stay marked
 // as a preview or hidden, so a failed request never announces an unreleased version.
-const released = "2.0.1";
+const released = "3.0.1";
 
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];

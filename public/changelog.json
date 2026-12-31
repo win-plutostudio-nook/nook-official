@@ -1,5 +1,29 @@
 [
   {
+    "version": "3.0.1",
+    "date": "2026-12-31",
+    "zh": {
+      "summary": "在桌面版里就能管理自己的 Nook Server，同步时能看到进度，也可以中途停止。",
+      "items": [
+        "有管理权限的设备可分别设置服务器「今日」和网页对话的模型与密钥，也可以调整「今日」的生成时间。",
+        "可查看服务器的活动记录，也可随时在服务器上创建一份加密备份。",
+        "同步时显示进度。在更改写入这台电脑之前，可以随时停止。",
+        "停止后，自动同步会暂停。已上传到服务器的内容不会撤回。",
+        "首次合并出错时，错误提示会一直保留。"
+      ]
+    },
+    "en": {
+      "summary": "Manage your Nook Server from the desktop app, see sync progress and stop a sync partway through.",
+      "items": [
+        "On a device with admin access, set separate models and keys for the server’s Today brief and web chat, and choose when Today is written.",
+        "View the server’s activity log, and create an encrypted backup on the server at any time.",
+        "Sync now shows its progress. You can stop it any time before changes are applied to this computer.",
+        "Stopping also pauses automatic sync. Anything already uploaded stays on the server.",
+        "If the first merge fails, the error now stays on screen."
+      ]
+    }
+  },
+  {
     "version": "3.0.0",
     "date": "2026-12-31",
     "zh": {
