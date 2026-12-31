@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nook 间白：离线桌面工作台</title>
+    <meta
+      name="description"
+      content="今日、看板、日历、还款、随记和白板，装进一个离线桌面应用。无需账号，记录保存在你的电脑上。支持 macOS、Windows 和 Linux。"
+    />
+    <meta name="theme-color" content="#e8e9e4" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://nook.plutostudio.win/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nook.plutostudio.win/" />
+    <meta property="og:title" content="Nook 间白" />
+    <meta
+      property="og:description"
+      content="今日、看板、日历、还款、随记和白板，装进一个离线桌面应用。"
+    />
+    <meta
+      property="og:image"
+      content="https://nook.plutostudio.win/shots/today.webp"
+    />
+    <link
+      rel="preload"
+      href="/fonts/hand.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/shots/today.webp?v=3"
+      as="image"
+      media="(min-width: 641px)"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/boot.js"></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="/" aria-label="Nook 间白">
+        <img src="/icon.svg" alt="" width="30" height="30" />
+        <span>Nook</span>
+      </a>
+      <nav class="bar-links">
+        <a href="#changelog" data-i18n="navChangelog">更新日志</a>
+        <a href="#download" data-i18n="navDownload">下载</a>
+        <button
+          class="lang"
+          type="button"
+          data-lang-toggle
+          aria-label="Switch to English"
+        >
+          EN
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1 class="hand" data-i18n="title">间白</h1>
+        <div class="pitch">
+          <p class="lede" data-i18n-html="lede">
+            今天的事、往后的日子、该还的款，<br />都在一个离线桌面应用里。
+          </p>
+          <p class="sub" data-i18n="sub">
+            无需账号，记录保存在这台电脑上。AI 可开可不开。
+          </p>
+          <div class="cta" data-cta>
+            <p class="retired-note" data-intel-note hidden></p>
+            <a
+              class="button"
+              href="/download/mac-arm"
+              data-primary
+              data-download="mac-arm"
+            >
+              <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" />
+              </svg>
+              <span data-primary-label>下载 macOS 版（Apple 芯片）</span>
+            </a>
+            <p class="meta">
+              <span data-version-line></span>
+              <span class="count" data-count hidden></span>
+            </p>
+            <p class="gate" data-intel-hint hidden>
+              <a href="#download" data-i18n="intelHint">使用 Intel Mac？</a>
+            </p>
+            <p class="gate" data-gate data-i18n="gate">
+              首次打开：右键点按 Nook 选择「打开」，或前往「系统设置 ›
+              隐私与安全性」点按「仍要打开」。
+            </p>
+          </div>
+          <p class="desktop-only" data-i18n-html="desktopOnly" hidden>
+            Nook 是桌面应用，适用于 macOS、Windows 和 Linux。<a href="#download"
+              >查看全部下载</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <figure class="stage">
+        <div class="frame">
+          <picture
+            ><source
+              media="(max-width: 640px)"
+              srcset="/shots/today-m.webp?v=3"
+              width="880"
+              height="1040"
+              data-shot="today-m" />
+            <img
+              src="/shots/today.webp?v=3"
+              width="2480"
+              height="1596"
+              alt=""
+              data-shot="today"
+              data-i18n-alt="todayAlt"
+          /></picture>
+        </div>
+        <figcaption data-i18n="todayText">
+          今明清单、今天的日程、逾期和到期，都在「今日」。AI
+          简报像一张便条，写着先做什么、要准备什么，点一句就到出处。
+        </figcaption>
+      </figure>
+
+      <section class="calendar" aria-labelledby="calendar-title">
+        <header class="intro">
+          <h2 id="calendar-title" data-i18n-html="calendarTitle">
+            所有日子，<mark>一张月历</mark>
+          </h2>
+          <p data-i18n="calendarText">
+            双击一天，新建日程或提醒。任务截止日和还款日也在同一格里。
+          </p>
+        </header>
+        <div class="frame">
+          <picture
+            ><source
+              media="(max-width: 640px)"
+              srcset="/shots/calendar-m.webp?v=3"
+              width="880"
+              height="1040"
+              data-shot="calendar-m" />
+            <img
+              src="/shots/calendar.webp?v=3"
+              width="2480"
+              height="1596"
+              loading="lazy"
+              alt=""
+              data-shot="calendar"
+              data-i18n-alt="calendarAlt"
+          /></picture>
+        </div>
+        <div class="slips">
+          <div class="slip">
+            <h3 data-i18n="lateTitle">昨天的提醒，今天才做完？</h3>
+            <p data-i18n="lateText">
+              下次照原定日期，或者从今天重新算起，由你选。
+            </p>
+            <picture class="card"
+              ><img
+                src="/shots/complete.webp?v=3"
+                width="1040"
+                height="448"
+                loading="lazy"
+                alt=""
+                data-shot="complete"
+                data-i18n-alt="completeAlt"
+            /></picture>
+          </div>
+          <div class="slip">
+            <h3 data-i18n="repeatTitle">提前提醒，按周期重复</h3>
+            <p data-i18n="repeatText">
+              从每天到每年，也可以自定间隔，或者只改这一次。通知由系统发出，不需要
+              AI。
+            </p>
+            <picture class="card"
+              ><img
+                src="/shots/reminder.webp?v=3"
+                width="1140"
+                height="642"
+                loading="lazy"
+                alt=""
+                data-shot="reminder"
+                data-i18n-alt="reminderAlt"
+            /></picture>
+          </div>
+        </div>
+      </section>
+
+      <section class="repayments" aria-labelledby="repayments-title">
+        <header class="intro">
+          <h2 id="repayments-title" data-i18n-html="repaymentsTitle">
+            还剩多少，<mark>心里有数</mark>
+          </h2>
+          <p data-i18n="repaymentsText">
+            逾期、本周、下周、本月和下月，各要还多少，离线也能看。
+          </p>
+        </header>
+        <div class="frame">
+          <picture
+            ><source
+              media="(max-width: 640px)"
+              srcset="/shots/repayments-m.webp?v=3"
+              width="880"
+              height="1040"
+              data-shot="repayments-m" />
+            <img
+              src="/shots/repayments.webp?v=3"
+              width="2480"
+              height="1596"
+              loading="lazy"
+              alt=""
+              data-shot="repayments"
+              data-i18n-alt="repaymentsAlt"
+          /></picture>
+        </div>
+        <ul class="facts">
+          <li>
+            <b class="hand" aria-hidden="true">¥ $ €</b>
+            <p data-i18n="factCurrency">每种货币分开汇总，不做换算。</p>
+          </li>
+          <li>
+            <b class="hand" aria-hidden="true">≈</b>
+            <p data-i18n="factEstimate">
+              账单没出，先填预估。还款时换成实际金额。
+            </p>
+          </li>
+          <li>
+            <b class="hand" aria-hidden="true">× 12</b>
+            <p data-i18n="factPlan">
+              按周、按月或自定周期，一次生成所有分期。可以部分还款，也可以提前结清。
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="views" aria-labelledby="views-title">
+        <h2 id="views-title" data-i18n-html="viewsTitle">
+          写下来，<mark>摆开看</mark>
+        </h2>
+        <div class="views-grid">
+          <div class="tabs" role="tablist" data-tabs>
+            <button
+              role="tab"
+              id="tab-kanban"
+              aria-controls="view-panel"
+              aria-selected="true"
+              data-tab="kanban"
+            >
+              <strong data-i18n="kanban">看板</strong
+              ><span class="desc"
+                ><span data-i18n="kanbanText"
+                  >工作和生活在同一页切换。双击空白处新建任务，拖动卡片改变状态。</span
+                ></span
+              >
+            </button>
+            <button
+              role="tab"
+              id="tab-notes"
+              aria-controls="view-panel"
+              aria-selected="false"
+              tabindex="-1"
+              data-tab="notes"
+            >
+              <strong data-i18n="notes">随记</strong
+              ><span class="desc"
+                ><span data-i18n="notesText"
+                  >用 Markdown 写。清单直接勾选，买菜和收拾行李都用它。</span
+                ></span
+              >
+            </button>
+            <button
+              role="tab"
+              id="tab-board"
+              aria-controls="view-panel"
+              aria-selected="false"
+              tabindex="-1"
+              data-tab="board"
+            >
+              <strong data-i18n="board">白板</strong
+              ><span class="desc"
+                ><span data-i18n="boardText"
+                  >手绘风格的画布。放上任务、随记和日程，点一下就打开原文。</span
+                ></span
+              >
+            </button>
+          </div>
+          <div>
+            <div
+              class="frame panel"
+              id="view-panel"
+              role="tabpanel"
+              aria-labelledby="tab-kanban"
+            >
+              <picture
+                ><source
+                  media="(max-width: 640px)"
+                  srcset="/shots/kanban-m.webp?v=3"
+                  width="880"
+                  height="1040"
+                  data-shot="kanban-m" />
+                <img
+                  src="/shots/kanban.webp?v=3"
+                  width="2480"
+                  height="1596"
+                  loading="lazy"
+                  alt=""
+                  data-shot="kanban"
+                  data-i18n-alt="kanbanAlt"
+                  data-panel-img
+              /></picture>
+            </div>
+            <p class="panel-caption" data-panel-caption>
+              工作和生活在同一页切换。双击空白处新建任务，拖动卡片改变状态。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="night" aria-labelledby="quick-title">
+        <div class="night-wrap">
+          <div class="quick">
+            <div class="quick-copy">
+              <p class="combo"><kbd data-mod>⌘</kbd><kbd>⇧</kbd><kbd>L</kbd></p>
+              <h2 id="quick-title" data-i18n-html="quickTitle">
+                在任何应用里，<mark>按一下就到</mark>
+              </h2>
+              <p data-i18n="quickText">
+                置顶的小窗会带上你在 Nook
+                里选中的内容，也能附上文件、接着聊以前的对话。快捷键可以改。
+              </p>
+              <div class="switch" role="group" data-switch>
+                <button
+                  type="button"
+                  aria-pressed="true"
+                  data-quick="ask"
+                  data-i18n="withAi"
+                >
+                  开启 AI
+                </button>
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  data-quick="jot"
+                  data-i18n="withoutAi"
+                >
+                  不用 AI
+                </button>
+              </div>
+              <p class="switch-note" role="status" data-quick-note>
+                边做别的边问，答案里的任务点开就到。
+              </p>
+            </div>
+            <picture class="window"
+              ><img
+                src="/shots/ask.webp?v=3"
+                width="1120"
+                height="1200"
+                loading="lazy"
+                alt=""
+                data-shot="ask"
+                data-i18n-alt="askAlt"
+                data-quick-img
+            /></picture>
+          </div>
+
+          <div class="plan">
+            <header class="intro">
+              <h2 data-i18n-html="planTitle">
+                截图进去，<mark>计划出来</mark>
+              </h2>
+              <p data-i18n="planText">
+                把账单发给
+                AI，它整理成还款计划。核对、确认之后才会保存，其他更改也是这样。
+              </p>
+            </header>
+            <div class="plan-stage">
+              <div class="frame">
+                <picture
+                  ><img
+                    src="/shots/ai.webp?v=3"
+                    width="2480"
+                    height="1860"
+                    loading="lazy"
+                    alt=""
+                    data-shot="ai"
+                    data-i18n-alt="aiAlt"
+                /></picture>
+              </div>
+              <picture class="review"
+                ><img
+                  src="/shots/review.webp?v=3"
+                  width="980"
+                  height="748"
+                  loading="lazy"
+                  alt=""
+                  data-shot="review"
+                  data-i18n-alt="reviewAlt"
+              /></picture>
+            </div>
+          </div>
+
+          <div class="access">
+            <div>
+              <h2 data-i18n-html="accessTitle">
+                能看什么，<mark>逐项决定</mark>
+              </h2>
+              <p data-i18n="accessText">
+                提问和每日简报分开授权。还款默认不开放。
+              </p>
+              <p data-i18n="briefText">
+                简报默认每天写一次，打开「今日」时才生成。也可以选上午、下午、晚上，有重要变化才更新，每天最多自动三次，或者只手动刷新。模型和思考强度可以单独选。
+              </p>
+              <p data-i18n="keyText">
+                接入 OpenAI、Anthropic、DeepSeek、Kimi、GLM
+                或兼容服务，用你自己的 API
+                密钥。密钥存入系统钥匙串，不进备份，请求直连服务商。
+              </p>
+            </div>
+            <picture class="card"
+              ><img
+                src="/shots/access.webp?v=3"
+                width="1144"
+                height="1084"
+                loading="lazy"
+                alt=""
+                data-shot="access"
+                data-i18n-alt="accessAlt"
+            /></picture>
+          </div>
+        </div>
+      </section>
+
+      <section class="devices" aria-labelledby="devices-title">
+        <header class="intro">
+          <h2 id="devices-title" data-i18n-html="devicesTitle">
+            几台设备，<mark>同一份记录</mark>
+          </h2>
+          <p data-i18n="devicesText">
+            在自己的机器上运行 Nook
+            Server，电脑和手机就能同步。它只供一个人使用，不连也不影响桌面版。
+          </p>
+        </header>
+        <p class="preview" data-preview>
+          <strong data-i18n="previewTag">3.0 源码预览</strong>
+          <span data-preview-text>当前下载的版本还没有下面这些功能。</span>
+        </p>
+        <ul class="platforms">
+          <li>
+            <h3 data-i18n="desktopName">桌面版</h3>
+            <p class="req" data-i18n="desktopText">
+              照常离线使用。连上服务器后自动同步，也可以只在点按时同步。
+            </p>
+            <div class="files">
+              <a href="https://github.com/win-plutostudio-nook/nook-desktop"
+                ><span>nook-desktop</span><small>GitHub</small></a
+              >
+            </div>
+          </li>
+          <li>
+            <h3 data-i18n="serverName">服务器</h3>
+            <p class="req" data-i18n="serverText">
+              可选，自己部署，需要 HTTPS 地址。放在哪台机器上由你决定。
+            </p>
+            <div class="files">
+              <a href="https://github.com/win-plutostudio-nook/nook-server"
+                ><span>nook-server</span><small>GitHub</small></a
+              >
+            </div>
+          </li>
+          <li>
+            <h3 data-i18n="webName">网页版</h3>
+            <p class="req" data-i18n="webText">
+              随服务器运行，手机上可添加到主屏幕。断网时照样能看能改，联网后同步。
+            </p>
+            <div class="files">
+              <a href="https://github.com/win-plutostudio-nook/nook-web"
+                ><span>nook-web</span><small>GitHub</small></a
+              >
+            </div>
+          </li>
+        </ul>
+        <ul class="points">
+          <li>
+            <h3 data-i18n="pairTitle">扫码加入，输码确认</h3>
+            <p data-i18n="pairText">
+              新设备扫描邀请二维码，显示 8 位配对码，在已连接的设备上输入即可批准。权限分管理、读写和只读，随时可以移除。
+            </p>
+          </li>
+          <li>
+            <h3 data-i18n="phoneTitle">手机上也能安排</h3>
+            <p data-i18n="phoneText">
+              今日、看板、日历、还款、随记和白板都在。系统提醒仍由桌面版发出。
+            </p>
+          </li>
+          <li>
+            <h3 data-i18n="modelsTitle">「今日」和网页对话，模型分开选</h3>
+            <p data-i18n="modelsText">
+              服务器按你定的时间，每天写一次「今日」。网页对话另设模型和密钥。两项都要填好密钥才能用。
+            </p>
+          </li>
+          <li>
+            <h3 data-i18n="lockTitle">离开一会儿，自动锁上</h3>
+            <p data-i18n="lockText">
+              设好密码，闲置 1 到 60 分钟后锁定，也可以只在启动时锁。锁只挡住这台设备上的界面，不加密数据。
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="local" aria-labelledby="local-title">
+        <h2 id="local-title" data-i18n-html="localTitle">
+          记录<mark>留在这台电脑</mark>
+        </h2>
+        <ul class="points">
+          <li>
+            <h3 data-i18n="syncTitle">没有账号，也不同步</h3>
+            <p data-i18n="syncText">换电脑时导出一份备份，到新电脑导入。</p>
+          </li>
+          <li>
+            <h3 data-i18n="alarmTitle">提醒不靠网络</h3>
+            <p data-i18n="alarmText">
+              关上窗口，Nook 在后台继续提醒。完全退出后才停。
+            </p>
+          </li>
+          <li>
+            <h3 data-i18n="updateTitle">更新由你决定</h3>
+            <p data-i18n="updateText">
+              点了「检查更新」才会联网检查，确认后再安装。
+            </p>
+          </li>
+          <li>
+            <h3 data-i18n="mirrorTitle">镜子只是镜子</h3>
+            <p data-i18n="mirrorText">
+              出门前照一下。画面不保存、不上传，也不用麦克风。
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="download" id="download" aria-labelledby="download-title">
+        <div class="download-head">
+          <h2 id="download-title">
+            <span data-i18n="downloadTitle">下载 Nook</span>
+            <span data-version></span>
+          </h2>
+          <p class="count" data-count hidden></p>
+        </div>
+        <ul class="platforms">
+          <li>
+            <h3>macOS</h3>
+            <p class="req" data-i18n="macReq">macOS 12.4 及以上，Apple 芯片</p>
+            <div class="files">
+              <a href="/download/mac-arm" data-download="mac-arm"
+                ><span data-i18n="macArm">Apple 芯片</span
+                ><small>.dmg</small></a
+              >
+            </div>
+            <div class="retired">
+              <p>
+                <span data-i18n="macIntel">Intel 芯片</span
+                ><strong data-i18n="unsupported">不再支持</strong>
+              </p>
+              <a
+                href="/download/mac-intel"
+                data-download="mac-intel"
+                data-intel-last
+                >下载最后支持的版本 1.2.4</a
+              >
+            </div>
+            <p class="gate" data-i18n="gate">
+              首次打开：右键点按 Nook 选择「打开」，或前往「系统设置 ›
+              隐私与安全性」点按「仍要打开」。
+            </p>
+          </li>
+          <li>
+            <h3>Windows</h3>
+            <p class="req" data-i18n="winReq">Windows 10 及以上，64 位</p>
+            <div class="files">
+              <a href="/download/windows" data-download="windows"
+                ><span data-i18n="winFile">安装程序</span><small>.exe</small></a
+              >
+            </div>
+          </li>
+          <li>
+            <h3>Linux</h3>
+            <p class="req" data-i18n="linuxReq">x86_64</p>
+            <div class="files">
+              <a href="/download/deb" data-download="deb"
+                ><span data-i18n="deb">Debian、Ubuntu</span
+                ><small>.deb</small></a
+              >
+              <a href="/download/rpm" data-download="rpm"
+                ><span data-i18n="rpm">Fedora、openSUSE</span
+                ><small>.rpm</small></a
+              >
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section
+        class="changelog"
+        id="changelog"
+        aria-labelledby="changelog-title"
+      >
+        <h2 id="changelog-title" data-i18n="changelogTitle">更新日志</h2>
+        <div class="releases" data-changelog></div>
+        <p class="changelog-error" role="status" data-changelog-error hidden>
+          <span data-i18n="changelogError">更新日志加载失败。</span>
+          <button type="button" data-changelog-retry data-i18n="retry">
+            重试
+          </button>
+        </p>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>© 2026 Pluto Studio</p>
+      <p data-i18n-html="fonts">
+        应用与标题字体：<a href="/fonts/Xiaolai-OFL.txt">小赖字体</a>、<a
+          href="/fonts/Excalifont-OFL.txt"
+          >Excalifont</a
+        >，SIL Open Font License
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,335 @@
+[
+  {
+    "version": "3.0.0",
+    "date": "2026-12-31",
+    "zh": {
+      "summary": "连上自己部署的 Nook Server，就能在几台设备间同步，也能用手机打开。不连服务器，桌面版照常离线使用。",
+      "items": [
+        "在「设置 → 同步与设备」中填写服务器地址或邀请链接，再到已连接的设备上输入 8 位配对码。每台设备可设为管理、读写或只读，随时可以移除。",
+        "首次同步先显示两边的记录数，确认后备份这台电脑的记录，再合并。同一条记录两边都改过时，保留两个版本。",
+        "可同步清单、任务、日程、还款、随记、白板和附件。AI 对话默认不同步，设置和 AI 密钥留在各自的设备上。",
+        "服务器可以每天定时写「今日」简报，连接后由它代替桌面版生成。简报与网页对话分别设置模型和密钥。",
+        "Nook Web 随你的服务器运行，用手机浏览器打开，可添加到主屏幕。断网时也能查看和修改，联网后再同步。",
+        "新增应用锁。设置密码后，可在闲置 1 到 60 分钟后锁定，或只在启动时锁定，快捷窗口也会一起锁住。锁不加密本机数据。",
+        "Nook Server 只供一个人使用，需要自行部署并配置 HTTPS。桌面版、服务器和网页版的源码都在 GitHub。"
+      ]
+    },
+    "en": {
+      "summary": "Connect to a Nook Server you host yourself to sync your devices and open Nook on your phone. Without one, the desktop app works offline as before.",
+      "items": [
+        "In Settings → Sync and devices, enter your server address or invite link, then type the 8-digit pairing code on a connected device. Give each device admin, edit or view access, and remove it at any time.",
+        "The first sync shows how many records each side has. Once you confirm, Nook backs up this computer’s records and merges. If a record changed on both sides, both versions are kept.",
+        "Lists, tasks, calendar entries, repayments, notes, whiteboards and attachments sync. AI chats don’t unless you turn them on. Settings and AI keys stay on each device.",
+        "The server can write the Today brief at a set time each day. When it does, the desktop app shows that brief instead of generating its own. The brief and web chat have separate models and keys.",
+        "Nook Web runs from your server. Open it in your phone’s browser and add it to the home screen. You can read and edit offline, then sync when you reconnect.",
+        "New app lock. Set a passcode, then lock after 1 to 60 idle minutes or only at launch. The quick window locks too. The lock doesn’t encrypt data on this computer.",
+        "Nook Server is for one person. You host it yourself and set up HTTPS. Source for the desktop app, server and web app is on GitHub."
+      ]
+    }
+  },
+  {
+    "version": "2.0.1",
+    "date": "2026-12-29",
+    "zh": {
+      "summary": "「今日」简报更简短，默认每天最多自动生成一次。",
+      "items": [
+        "清单、任务、日程和还款在本地实时更新。查看「今日」时，AI 优先提示先做什么、接下来要准备什么。可随时手动刷新。",
+        "在「AI 服务」中可改为仅手动，或在重要安排变化时每天最多自动更新三次。简报可单独选择模型和思考强度。",
+        "修复简报中露出来源编号的问题。点击一句话即可打开记录或从多个来源中选择。",
+        "AI 对话和快捷提问现在明确区分工作看板、生活看板与白板。",
+        "修复 Mac 上首次打开「镜子」可能无法请求摄像头权限的问题。"
+      ]
+    },
+    "en": {
+      "summary": "Today’s shorter brief runs automatically at most once a day by default.",
+      "items": [
+        "Lists, tasks, calendar entries and repayments update locally. The brief focuses on what to do first and what to prepare. Refresh it manually at any time.",
+        "In AI settings, choose manual updates or up to three automatic updates a day when important plans change. You can select a separate model and reasoning effort for the brief.",
+        "Fixed stray source numbers in the brief. Click a sentence to open its source or choose among several records.",
+        "Chat and Quick Ask now distinguish Work and Life Kanban tasks from whiteboards.",
+        "Fixed a problem that could prevent Mirror from requesting camera access on Mac."
+      ]
+    }
+  },
+  {
+    "version": "2.0.0",
+    "date": "2026-12-29",
+    "zh": {
+      "summary": "用「今日」安排一天，打开日历看接下来的事，在「还款」里算清每周和每月要准备多少钱。",
+      "items": [
+        "「今日」集中显示今明清单、当天安排、进行中和到期事项。工作和生活可在「看板」切换，长期和未排期任务仍在原处。",
+        "双击日历中的日期，新建日程或提醒。日程会提示时间冲突。重复提醒跨日完成时，可保留原周期或从完成日重新计算。",
+        "按平台管理还款计划，分币种查看本周、下周、本月和下月待还金额。可标记预估金额、记录部分还款或提前结清。",
+        "原购物清单自动迁入「随记」，保留勾选状态。在阅读时直接勾选、追加或清除已完成项，也可把单项移到今日清单、看板或日历。",
+        "按 ⌘ / Ctrl + Shift + L 唤起置顶小窗。可以连续提问、附上截图或快速记录。对话保存在 AI 页，未启用 AI 时可直接记清单、任务或随记。",
+        "AI 简报随安排变化更新。提问和简报可分别授权，还款默认关闭。AI 可将账单截图或原有任务整理成还款计划，确认后才写入。",
+        "只设截止日期的任务，按提前天数和时刻提醒。可在设置中申请或测试系统通知。侧栏新增「镜子」，切走应用即关闭摄像头。",
+        "升级前建议导出备份。旧版未完成的循环任务移入回收站，已完成和归档记录保留。仅日期任务从当天深夜倒推的旧提醒会移除。新版可导入旧备份，新备份需用 2.0 或更高版本打开。"
+      ]
+    },
+    "en": {
+      "summary": "Plan the day in Today, look ahead in Calendar, and see how much to set aside each week and month in Repayments.",
+      "items": [
+        "Today brings together quick lists, appointments, work in progress and due items. Switch between Work and Life in Kanban. Long-term and unscheduled tasks stay on their boards.",
+        "Double-click a date to create an event or reminder. Calendar flags overlapping events. Finish a recurring reminder on a different day and choose whether to keep the schedule or restart from that day.",
+        "Group repayment plans by provider and see amounts due this week, next week, this month and next month in each currency. Track estimates, partial payments and early payoffs.",
+        "Your shopping list moves to Notes with its checkmarks intact. Check off items, add more or clear completed rows while reading. Move individual items to Today, Kanban or Calendar.",
+        "Press ⌘ / Ctrl + Shift + L to open the pinned Quick Ask window. Ask follow-up questions and attach screenshots. Conversations appear on the AI page. Capture list items, tasks and notes even with AI off.",
+        "The brief refreshes as plans change. Set separate permissions for chat and briefs. Repayments are private by default. AI can turn a statement screenshot or existing tasks into a repayment plan for you to review and confirm.",
+        "For date-only tasks, choose how many days ahead to be reminded and at what time. Check system notifications in Settings. Open Mirror from the sidebar. Switching apps turns the camera off.",
+        "Export a backup before upgrading. Unfinished legacy recurring tasks move to Trash. Completed and archived records stay in place. Old reminders calculated from the end of a date-only deadline are removed. Nook 2.0 imports older backups. New backups require 2.0 or later."
+      ]
+    }
+  },
+  {
+    "version": "1.3.1",
+    "date": "2026-12-28",
+    "zh": {
+      "summary": "随记改用双栏布局，日期和时间可以点选或键入，设置中可切换字体。",
+      "items": [
+        "在左栏写随记、搜索和筛选，点选一条即可在右栏阅读或编辑全文。宽表格可以横向滚动。",
+        "在月历中跳转年月、选择今天或明天。截止时间和提醒时间使用 24 小时制，可直接输入 18:05 或 1805。",
+        "在设置中切换系统字体和手写体，快捷窗口同步切换。白板画布和导出保持原样。"
+      ]
+    },
+    "en": {
+      "summary": "A two-pane Notes view, new date and time pickers, and a choice of fonts.",
+      "items": [
+        "Write, search and filter notes on the left. Select a note to read or edit it in full on the right. Scroll wide tables horizontally.",
+        "Jump to a month or year, today or tomorrow. Pick a due or reminder time on a 24-hour clock or type 18:05 or 1805.",
+        "Switch between system and handwritten fonts in Settings. Quick windows follow your choice. Whiteboard drawings and exports keep their original lettering."
+      ]
+    }
+  },
+  {
+    "version": "1.3.0",
+    "date": "2026-12-28",
+    "zh": {
+      "summary": "今天和明天的清单、AI 简报、批量操作、重复任务与统一回收站。",
+      "items": [
+        "在「今日」给今天和明天各写一份清单。可粘贴多行、拖动排序、顺延或转成工作和生活任务。",
+        "每天零点自动归档。展开「昨天未完成」可选回今天要做的事，历史保留每天的记录。完成趋势可分别查看清单和任务。",
+        "AI 可帮你整理清单。开启 AI 并选定默认服务后，每日简报会参考今明清单，总结逾期事项和从今天起三天内的安排。",
+        "AI 可查找任务和随记，一次提出多项新建、修改和删除，由你勾选确认。回答途中可以引导，也可以排队下一条。",
+        "任务可按天、周、月、年重复，提醒可自定提前天数和时间。",
+        "随记可加标题，也可与任务互相关联，页面改为多列卡片。",
+        "任务可多选删除，已完成的可批量归档。",
+        "回收站集中管理任务、清单、随记、白板、购物和 AI 对话。",
+        "界面换用小赖字体和 Excalifont 手写字体。"
+      ]
+    },
+    "en": {
+      "summary": "Today and tomorrow lists, daily AI briefs, bulk changes, repeating tasks and shared trash.",
+      "items": [
+        "Write a list for today and another for tomorrow. Paste multiple lines, drag to reorder, move items between days or turn them into Work or Life tasks.",
+        "Lists enter history at local midnight. Bring back unfinished items from yesterday and filter the completion chart by tasks or list items.",
+        "AI can organize your lists. With AI on and a default service selected, the daily brief uses both lists to flag overdue work and upcoming plans through the day after tomorrow.",
+        "AI looks up tasks and notes, then proposes several additions, edits and deletions at once for you to check and confirm. Steer an answer while it runs, or queue your next message.",
+        "Tasks repeat daily, weekly, monthly or yearly, with reminders at the days and times you choose.",
+        "Notes can have a title and link to tasks, on a new multi-column page.",
+        "Select several tasks to delete them together, and archive completed tasks in bulk.",
+        "Trash now holds tasks, daily list items, notes, whiteboards, shopping items and AI chats.",
+        "The interface now uses the Xiaolai and Excalifont handwriting fonts."
+      ]
+    }
+  },
+  {
+    "version": "1.2.5",
+    "date": "2026-12-28",
+    "zh": {
+      "summary": "归档按自然日计算，历史可以搜索。",
+      "items": [
+        "历史按归档日期排列，可搜索标题、备注和附件名，并按工作或生活筛选。",
+        "回收站的保留期限可选 1 到 90 天或永不清理，立即到期的项目会先请你确认。",
+        "从此版本起不再支持 Intel Mac，1.2.4 仍可下载。"
+      ]
+    },
+    "en": {
+      "summary": "Archiving follows calendar days, and history is searchable.",
+      "items": [
+        "History is grouped by archive date. Search titles, notes and attachment names, or filter by work and life.",
+        "Keep trash for 1 to 90 days or forever. Nook asks first if a new limit would delete something right away.",
+        "Intel Macs are no longer supported from this version. 1.2.4 stays available."
+      ]
+    }
+  },
+  {
+    "version": "1.2.4",
+    "date": "2026-12-20",
+    "zh": {
+      "summary": "随记的操作按钮始终可见。",
+      "items": ["添加附件移到编辑工具栏。", "最后一个支持 Intel Mac 的版本。"]
+    },
+    "en": {
+      "summary": "Note actions stay visible.",
+      "items": [
+        "Adding attachments moved to the editor toolbar.",
+        "The last version for Intel Macs."
+      ]
+    }
+  },
+  {
+    "version": "1.2.3",
+    "date": "2026-12-20",
+    "zh": {
+      "summary": "拖入文件不再替换窗口内容。",
+      "items": [
+        "文件可拖入任务、随记和 AI 消息作为附件，图片可拖入白板。",
+        "AI 可读取电脑里的图片、PDF 和文本文件。"
+      ]
+    },
+    "en": {
+      "summary": "Dropping a file no longer replaces the window.",
+      "items": [
+        "Drop files on tasks, notes and AI messages to attach them, or images on a whiteboard.",
+        "AI accepts images, PDFs and text files from your computer."
+      ]
+    }
+  },
+  {
+    "version": "1.2.2",
+    "date": "2026-12-20",
+    "zh": {
+      "summary": "修复删除当前 AI 对话后内容仍在的问题。",
+      "items": ["删除后，AI 页和快速提问窗口都会转到新对话。"]
+    },
+    "en": {
+      "summary": "Fixed an open AI chat staying on screen after it was deleted.",
+      "items": ["The AI page and the quick-ask window now move to a new chat."]
+    }
+  },
+  {
+    "version": "1.2.1",
+    "date": "2026-12-19",
+    "zh": {
+      "summary": "预设 AI 服务，Mac 更新时保留原应用。",
+      "items": [
+        "OpenAI、Anthropic、DeepSeek、Kimi 和 GLM 的地址与参数已预先填好。",
+        "Kimi 和 GLM 可切换国际或中国地区。",
+        "从此版本起，macOS 更新后 Dock 图标保持不变。"
+      ]
+    },
+    "en": {
+      "summary": "AI service presets, and Mac updates that keep the app in place.",
+      "items": [
+        "Addresses and settings for OpenAI, Anthropic, DeepSeek, Kimi and GLM are filled in.",
+        "Kimi and GLM can switch between international and China regions.",
+        "From this version on, the Dock icon stays put after a macOS update."
+      ]
+    }
+  },
+  {
+    "version": "1.2.0",
+    "date": "2026-12-19",
+    "zh": {
+      "summary": "新增可选的 AI。",
+      "items": [
+        "AI 页和随时呼出的快速提问窗口，使用你自己的 API 密钥。",
+        "密钥存入系统钥匙串，不进备份。",
+        "AI 可查找任务和随记，经你确认后新建。"
+      ]
+    },
+    "en": {
+      "summary": "Added optional AI.",
+      "items": [
+        "An AI page and a quick-ask window you can open from any app, with your own API key.",
+        "Keys are stored in the system keychain and left out of backups.",
+        "AI can look up tasks and notes, and add new ones after you confirm."
+      ]
+    }
+  },
+  {
+    "version": "1.1.3",
+    "date": "2026-12-19",
+    "zh": {
+      "summary": "新增英文界面。",
+      "items": [
+        "首次启动按系统语言显示，可在设置中切换。",
+        "白板文字按单词换行。"
+      ]
+    },
+    "en": {
+      "summary": "Added the English interface.",
+      "items": [
+        "Nook follows the system language on first launch. Change it in Settings.",
+        "Whiteboard text wraps between words."
+      ]
+    }
+  },
+  {
+    "version": "1.1.2",
+    "date": "2026-12-19",
+    "zh": {
+      "summary": "白板文字可以就地编辑。",
+      "items": ["双击图形在框内写字，双击直线或箭头添加标注。"]
+    },
+    "en": {
+      "summary": "Edit whiteboard text in place.",
+      "items": [
+        "Double-click a shape to write inside it, or a line or arrow to label it."
+      ]
+    }
+  },
+  {
+    "version": "1.1.1",
+    "date": "2026-12-19",
+    "zh": {
+      "summary": "长随记可折叠，也可专注阅读和编辑。",
+      "items": [
+        "在看板列中直接新建任务并选择优先级。",
+        "任务修改后需点击保存，关闭前会提醒未保存的更改。"
+      ]
+    },
+    "en": {
+      "summary": "Long notes fold, with a focus mode for reading and editing.",
+      "items": [
+        "Add a task and set its priority right in a board column.",
+        "Task edits are saved explicitly, with a prompt before closing unsaved changes."
+      ]
+    }
+  },
+  {
+    "version": "1.1.0",
+    "date": "2026-12-19",
+    "zh": {
+      "summary": "全新界面，应用内即可更新。",
+      "items": [
+        "在设置中检查并安装更新，安装前校验签名。",
+        "macOS 菜单栏图标默认隐藏，可在设置中开启。"
+      ]
+    },
+    "en": {
+      "summary": "A new look, and updates from inside the app.",
+      "items": [
+        "Check for and install updates in Settings. Signatures are verified first.",
+        "The macOS menu bar icon is hidden by default. Turn it on in Settings."
+      ]
+    }
+  },
+  {
+    "version": "1.0.1",
+    "date": "2026-12-19",
+    "zh": { "summary": "修正 macOS 应用的签名。", "items": [] },
+    "en": { "summary": "Corrected app signing on macOS.", "items": [] }
+  },
+  {
+    "version": "1.0.0",
+    "date": "2026-12-19",
+    "zh": {
+      "summary": "首个版本。",
+      "items": [
+        "工作和生活看板、今日、Markdown 随记、手绘白板和购物清单。",
+        "全局快捷键快速记录，到期提醒，备份导出与导入。",
+        "离线可用，无需账号。"
+      ]
+    },
+    "en": {
+      "summary": "The first version.",
+      "items": [
+        "Work and life boards, Today, Markdown notes, hand-drawn whiteboards and a shopping list.",
+        "Global shortcuts for quick capture, due reminders, and backup export and import.",
+        "Works offline with no account."
+      ]
+    }
+  }
+]
