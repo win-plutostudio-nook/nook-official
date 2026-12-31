@@ -1,5 +1,23 @@
 [
   {
+    "version": "3.0.2",
+    "date": "2026-12-31",
+    "zh": {
+      "summary": "服务器「今日」简报和网页对话可以分别设置输出上限。",
+      "items": [
+        "在「同步与设备」中打开「服务器今日与 AI」。输出上限留空时，使用模型 API 的默认值。",
+        "更新 Nook Server 后，手动生成失败不会再跳过当天的定时简报。"
+      ]
+    },
+    "en": {
+      "summary": "Set separate output limits for the server’s Today brief and web chat.",
+      "items": [
+        "Open Server Today and AI in Sync and devices. Leave an output limit blank to use the model API’s default.",
+        "With the updated Nook Server, a failed manual refresh no longer skips the scheduled brief for that day."
+      ]
+    }
+  },
+  {
     "version": "3.0.1",
     "date": "2026-12-31",
     "zh": {
