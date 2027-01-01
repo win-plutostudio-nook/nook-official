@@ -45,6 +45,20 @@ const text = {
     notesText: "用 Markdown 写。清单直接勾选，买菜和收拾行李都用它。",
     board: "白板",
     boardText: "手绘风格的画布。放上任务、随记和日程，点一下就打开原文。",
+    meetingsTitle: "会中转写，<mark>会后出纪要</mark>",
+    meetingsText:
+      "在桌面版接入自己的 AI 服务即可使用。翻译和纪要可以各选模型。",
+    duringTitle: "双语字幕，随时开关",
+    duringText: "中英文语音都能识别，并区分发言人。",
+    afterTitle: "行动项，确认后转任务",
+    afterText: "点一下时间，就能找到原话。",
+    recordingTitle: "音频留在本机",
+    recordingText:
+      "默认保留 7 天，语音也在本机识别。会议文字会发给所选 AI，用于翻译和纪要，可能产生费用。",
+    readTitle: "网页版只读",
+    readText: "连上自己的 Nook Server，就能查看和搜索会议文字。",
+    meetingsAlt: "会议页：会后生成的纪要，下方是待确认的行动项",
+    "meetings-mAlt": "会议逐字稿：按发言人分段，原文下方是译文",
     quickTitle: "在任何应用里，<mark>按一下就到</mark>",
     quickText:
       "置顶的小窗会带上你在 Nook 里选中的内容，也能附上文件、接着聊以前的对话。快捷键可以改。",
@@ -78,7 +92,7 @@ const text = {
       "新设备扫描邀请二维码，显示 8 位配对码，在已连接的设备上输入即可批准。权限分管理、读写和只读，随时可以移除。",
     phoneTitle: "手机上也能安排",
     phoneText:
-      "今日、看板、日历、还款、随记和白板都在。系统提醒仍由桌面版发出。",
+      "今日、看板、日历、还款、随记和白板都在，会议文字也能查看。系统提醒仍由桌面版发出。",
     modelsTitle: "「今日」和网页对话，模型分开选",
     modelsText:
       "服务器按你定的时间，每天写一次「今日」。网页对话另设模型和密钥。两项都要填好密钥才能用。",
@@ -112,7 +126,7 @@ const text = {
     reviewAlt: "还款计划的确认卡片，列出平台、期数、金额和每期日期",
     accessAlt: "AI 设置：每日简报的选项，以及各模块可以查看的内容",
     downloadTitle: "下载 Nook",
-    macReq: "macOS 12.4 及以上，Apple 芯片",
+    macReq: "macOS 12.4 及以上，Apple 芯片。录制系统声音需 macOS 13 及以上",
     macArm: "Apple 芯片",
     macIntel: "Intel 芯片",
     unsupported: "不再支持",
@@ -181,6 +195,22 @@ const text = {
     board: "Whiteboard",
     boardText:
       "A hand-drawn canvas. Place tasks, notes and events on it, then click one to open it.",
+    meetingsTitle: "Live transcript, <mark>minutes to follow</mark>",
+    meetingsText:
+      "Connect your own AI service in the desktop app to get started. Translation and minutes can use different models.",
+    duringTitle: "Bilingual captions, on or off",
+    duringText: "Recognizes Chinese and English, and tells speakers apart.",
+    afterTitle: "Action items become tasks when you confirm",
+    afterText: "Click a time to find the original words.",
+    recordingTitle: "Audio stays on your computer",
+    recordingText:
+      "It’s kept for 7 days by default, and speech is recognized there too. Meeting text goes to the AI you chose for translation and minutes, which may cost money.",
+    readTitle: "View-only on the web",
+    readText: "Connect your own Nook Server to read and search meeting text.",
+    meetingsAlt:
+      "The Meetings page with minutes written after the meeting and action items to confirm below",
+    "meetings-mAlt":
+      "A meeting transcript grouped by speaker, with a translation under each line",
     quickTitle: "One shortcut, <mark>from any app</mark>",
     quickText:
       "A small window stays on top and brings along what you’ve selected in Nook. Attach files or pick up an earlier chat. You can change the shortcut.",
@@ -217,7 +247,7 @@ const text = {
       "Scan the invite with a new device to get an 8-digit code, then enter it on a connected one. Choose admin, edit or view access, and remove a device at any time.",
     phoneTitle: "Plan from your phone",
     phoneText:
-      "Today, Kanban, Calendar, Repayments, Notes and Whiteboard are all there. System alerts still come from the desktop app.",
+      "Today, Kanban, Calendar, Repayments, Notes and Whiteboard are all there, and you can read your meetings. System alerts still come from the desktop app.",
     modelsTitle: "Separate models for Today and web chat",
     modelsText:
       "The server writes Today once a day at the time you set. Web chat has its own model and key. Each stays off until you add a key.",
@@ -263,7 +293,8 @@ const text = {
     accessAlt:
       "AI settings with daily brief options and what each module shares",
     downloadTitle: "Download Nook",
-    macReq: "macOS 12.4 or later, Apple silicon",
+    macReq:
+      "macOS 12.4 or later, Apple silicon. Recording system audio needs macOS 13 or later",
     macArm: "Apple silicon",
     macIntel: "Intel",
     unsupported: "No longer supported",

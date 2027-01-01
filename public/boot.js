@@ -19,7 +19,7 @@ root.lang = firstLang === "zh" ? "zh-CN" : "en";
 
 // Each language shows the app in that language. The revision skips day-old caches.
 const shotSrc = (name) =>
-  "/shots/" + name + (root.lang === "en" ? "-en" : "") + ".webp?v=3";
+  "/shots/" + name + (root.lang === "en" ? "-en" : "") + ".webp?v=31";
 function setShot(el, name = el.dataset.shot) {
   el.dataset.shot = name;
   const attr = el.matches("source") ? "srcset" : "src";

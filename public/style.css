@@ -474,6 +474,28 @@ h2 {
   transform: scale(0.985);
 }
 
+/* Meetings: the words on the left, what came of them on the right */
+.meetings {
+  width: var(--wrap);
+  margin: clamp(96px, 13vw, 168px) auto 0;
+  scroll-margin-top: 24px;
+}
+.talk {
+  display: grid;
+  /* The two pictures' proportions, so both come out equally tall. */
+  grid-template-columns: minmax(0, 880fr) minmax(0, 1616fr);
+  gap: clamp(28px, 4vw, 48px) clamp(16px, 2.4vw, 28px);
+}
+.talk figure {
+  margin: 0;
+}
+.talk p {
+  margin-top: 4px;
+}
+.talk h3 {
+  color: var(--ink);
+}
+
 /* Quick window and AI, in the app's dark theme */
 .night {
   --ink: #f7f2ed;
@@ -952,8 +974,16 @@ details.release > ul {
   .points {
     grid-template-columns: minmax(0, 1fr);
   }
+  .talk {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* Too wide to read on a phone; its caption says it. */
+  .talk figure + figure .frame,
   .plan .frame {
     display: none;
+  }
+  .talk figure + figure figcaption {
+    margin-top: 0;
   }
   .review {
     display: block;

@@ -6,7 +6,7 @@
     <title>Nook 间白：离线桌面工作台</title>
     <meta
       name="description"
-      content="今日、看板、日历、还款、随记和白板，装进一个离线桌面应用。无需账号，记录保存在你的电脑上。支持 macOS、Windows 和 Linux。"
+      content="今日、看板、日历、还款、随记和白板，装进一个离线桌面应用。接入自己的 AI 服务，还能实时转写会议、生成纪要。无需账号，支持 macOS、Windows 和 Linux。"
     />
     <meta name="theme-color" content="#e8e9e4" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
@@ -16,7 +16,7 @@
     <meta property="og:title" content="Nook 间白" />
     <meta
       property="og:description"
-      content="今日、看板、日历、还款、随记和白板，装进一个离线桌面应用。"
+      content="今日、看板、日历、还款、随记和白板，装进一个离线桌面应用。接入自己的 AI 服务，还能转写会议、生成纪要。"
     />
     <meta
       property="og:image"
@@ -106,7 +106,7 @@
           /></picture>
           <noscript
             ><img
-              src="/shots/today.webp?v=3"
+              src="/shots/today.webp?v=31"
               width="2480"
               height="1596"
               alt="今日页"
@@ -131,12 +131,12 @@
           <picture
             ><source
               media="(max-width: 640px)"
-              srcset="/shots/calendar-m.webp?v=3"
+              srcset="/shots/calendar-m.webp?v=31"
               width="880"
               height="1040"
               data-shot="calendar-m" />
             <img
-              src="/shots/calendar.webp?v=3"
+              src="/shots/calendar.webp?v=31"
               width="2480"
               height="1596"
               loading="lazy"
@@ -153,7 +153,7 @@
             </p>
             <picture class="card"
               ><img
-                src="/shots/complete.webp?v=3"
+                src="/shots/complete.webp?v=31"
                 width="1040"
                 height="448"
                 loading="lazy"
@@ -170,7 +170,7 @@
             </p>
             <picture class="card"
               ><img
-                src="/shots/reminder.webp?v=3"
+                src="/shots/reminder.webp?v=31"
                 width="1140"
                 height="642"
                 loading="lazy"
@@ -195,12 +195,12 @@
           <picture
             ><source
               media="(max-width: 640px)"
-              srcset="/shots/repayments-m.webp?v=3"
+              srcset="/shots/repayments-m.webp?v=31"
               width="880"
               height="1040"
               data-shot="repayments-m" />
             <img
-              src="/shots/repayments.webp?v=3"
+              src="/shots/repayments.webp?v=31"
               width="2480"
               height="1596"
               loading="lazy"
@@ -290,12 +290,12 @@
               <picture
                 ><source
                   media="(max-width: 640px)"
-                  srcset="/shots/kanban-m.webp?v=3"
+                  srcset="/shots/kanban-m.webp?v=31"
                   width="880"
                   height="1040"
                   data-shot="kanban-m" />
                 <img
-                  src="/shots/kanban.webp?v=3"
+                  src="/shots/kanban.webp?v=31"
                   width="2480"
                   height="1596"
                   loading="lazy"
@@ -310,6 +310,70 @@
             </p>
           </div>
         </div>
+      </section>
+
+      <section class="meetings" id="meetings" aria-labelledby="meetings-title">
+        <header class="intro">
+          <h2 id="meetings-title" data-i18n-html="meetingsTitle">
+            会中转写，<mark>会后出纪要</mark>
+          </h2>
+          <p data-i18n="meetingsText">
+            在桌面版接入自己的 AI 服务即可使用。翻译和纪要可以各选模型。
+          </p>
+        </header>
+        <div class="talk">
+          <figure>
+            <div class="frame">
+              <picture
+                ><img
+                  src="/shots/meetings-m.webp?v=31"
+                  width="880"
+                  height="1040"
+                  loading="lazy"
+                  alt="会议逐字稿：按发言人分段，原文下方是译文"
+                  data-shot="meetings-m"
+                  data-i18n-alt="meetings-mAlt"
+              /></picture>
+            </div>
+            <figcaption>
+              <h3 data-i18n="duringTitle">双语字幕，随时开关</h3>
+              <p data-i18n="duringText">中英文语音都能识别，并区分发言人。</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="frame">
+              <picture
+                ><img
+                  src="/shots/meetings.webp?v=31"
+                  width="2480"
+                  height="1596"
+                  loading="lazy"
+                  alt="会议页：会后生成的纪要，下方是待确认的行动项"
+                  data-shot="meetings"
+                  data-i18n-alt="meetingsAlt"
+              /></picture>
+            </div>
+            <figcaption>
+              <h3 data-i18n="afterTitle">行动项，确认后转任务</h3>
+              <p data-i18n="afterText">点一下时间，就能找到原话。</p>
+            </figcaption>
+          </figure>
+        </div>
+        <ul class="points">
+          <li>
+            <h3 data-i18n="recordingTitle">音频留在本机</h3>
+            <p data-i18n="recordingText">
+              默认保留 7 天，语音也在本机识别。会议文字会发给所选
+              AI，用于翻译和纪要，可能产生费用。
+            </p>
+          </li>
+          <li>
+            <h3 data-i18n="readTitle">网页版只读</h3>
+            <p data-i18n="readText">
+              连上自己的 Nook Server，就能查看和搜索会议文字。
+            </p>
+          </li>
+        </ul>
       </section>
 
       <section class="night" aria-labelledby="quick-title">
@@ -348,7 +412,7 @@
             </div>
             <picture class="window"
               ><img
-                src="/shots/ask.webp?v=3"
+                src="/shots/ask.webp?v=31"
                 width="1120"
                 height="1200"
                 loading="lazy"
@@ -373,7 +437,7 @@
               <div class="frame">
                 <picture
                   ><img
-                    src="/shots/ai.webp?v=3"
+                    src="/shots/ai.webp?v=31"
                     width="2480"
                     height="1860"
                     loading="lazy"
@@ -384,7 +448,7 @@
               </div>
               <picture class="review"
                 ><img
-                  src="/shots/review.webp?v=3"
+                  src="/shots/review.webp?v=31"
                   width="980"
                   height="748"
                   loading="lazy"
@@ -414,7 +478,7 @@
             </div>
             <picture class="card"
               ><img
-                src="/shots/access.webp?v=3"
+                src="/shots/access.webp?v=31"
                 width="1144"
                 height="1084"
                 loading="lazy"
@@ -485,7 +549,7 @@
           <li>
             <h3 data-i18n="phoneTitle">手机上也能安排</h3>
             <p data-i18n="phoneText">
-              今日、看板、日历、还款、随记和白板都在。系统提醒仍由桌面版发出。
+              今日、看板、日历、还款、随记和白板都在，会议文字也能查看。系统提醒仍由桌面版发出。
             </p>
           </li>
           <li>
@@ -544,7 +608,9 @@
         <ul class="platforms">
           <li>
             <h3>macOS</h3>
-            <p class="req" data-i18n="macReq">macOS 12.4 及以上，Apple 芯片</p>
+            <p class="req" data-i18n="macReq">
+              macOS 12.4 及以上，Apple 芯片。录制系统声音需 macOS 13 及以上
+            </p>
             <div class="files">
               <a href="/download/mac-arm" data-download="mac-arm"
                 ><span data-i18n="macArm">Apple 芯片</span
