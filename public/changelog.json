@@ -1,5 +1,25 @@
 [
   {
+    "version": "3.1.0",
+    "date": "2026-12-31",
+    "zh": {
+      "summary": "桌面端新增会议记录，支持本机实时转写和双语字幕。",
+      "items": [
+        "在「会议」或日程中开始线上、线下会议，悬浮窗可随时标记重点。首次使用需下载语音模型。",
+        "在「AI 服务」分别设置翻译和纪要模型。会后可追问、回放原声、将行动项转为任务。",
+        "录音只保存在录制设备上，默认保留 7 天。配对新版服务器后，可在 Web 只读查看和搜索会议文字。"
+      ]
+    },
+    "en": {
+      "summary": "Record meetings on desktop with live local transcription and bilingual captions.",
+      "items": [
+        "Start from Meetings or a calendar event. Mark highlights in the floating window. Download speech models on first use.",
+        "Choose separate AI models for translation and minutes. Ask follow-up questions, replay audio and turn actions into tasks.",
+        "Recordings stay on the original device for seven days by default. With an updated paired server, read and search meeting text on the web."
+      ]
+    }
+  },
+  {
     "version": "3.0.2",
     "date": "2026-12-31",
     "zh": {
