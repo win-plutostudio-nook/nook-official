@@ -66,13 +66,13 @@ const text = {
     withoutAi: "不用 AI",
     planTitle: "截图进去，<mark>计划出来</mark>",
     planText:
-      "把账单发给 AI，它整理成还款计划。核对、确认之后才会保存，其他更改也是这样。",
+      "把账单发给 AI，它整理成还款计划。更改默认先预览，确认后才保存，也可以设为自动。",
     accessTitle: "能看什么，<mark>逐项决定</mark>",
     accessText: "提问和每日简报分开授权。还款默认不开放。",
     briefText:
       "简报默认每天写一次，打开「今日」时才生成。也可以选上午、下午、晚上，有重要变化才更新，每天最多自动三次，或者只手动刷新。模型和思考强度可以单独选。",
     keyText:
-      "接入 OpenAI、Anthropic、DeepSeek、Kimi、GLM 或兼容服务，用你自己的 API 密钥。密钥存入系统钥匙串，不进备份，请求直连服务商。",
+      "接入 OpenAI、Anthropic、DeepSeek、Kimi、GLM 或兼容服务，用你自己的 API 密钥。桌面版默认使用本机 AI，密钥存入系统钥匙串，不进备份，请求直连服务商。也可以改用服务器 AI。",
     devicesTitle: "几台设备，<mark>同一份记录</mark>",
     devicesText:
       "在自己的机器上运行 Nook Server，电脑和手机就能同步。它只供一个人使用，不连也不影响桌面版。",
@@ -92,10 +92,10 @@ const text = {
       "新设备扫描邀请二维码，显示 8 位配对码，在已连接的设备上输入即可批准。权限分管理、读写和只读，随时可以移除。",
     phoneTitle: "手机上也能安排",
     phoneText:
-      "今日、看板、日历、还款、随记和白板都在，会议文字也能查看。系统提醒仍由桌面版发出。",
-    modelsTitle: "「今日」和网页对话，模型分开选",
+      "今日、看板、日历、还款、随记和白板都在，会议文字也能查看。还能让 AI 帮你排日程。系统提醒仍由桌面版发出。",
+    modelsTitle: "服务商和模型，按用途选",
     modelsText:
-      "服务器按你定的时间，每天写一次「今日」。网页对话另设模型和密钥。两项都要填好密钥才能用。",
+      "在服务器上为提问、每日简报、会议纪要和翻译分别选择。密钥加密存在服务器上，不会发回设备。每日简报按你定的时间生成。",
     lockTitle: "离开一会儿，自动锁上",
     lockText:
       "设好密码，闲置 1 到 60 分钟后锁定，也可以只在启动时锁。锁只挡住这台设备上的界面，不加密数据。",
@@ -218,14 +218,14 @@ const text = {
     withoutAi: "Without AI",
     planTitle: "Screenshot in, <mark>plan out</mark>",
     planText:
-      "Send AI a statement and it drafts a repayment plan. Nothing is saved until you’ve checked and approved it. The same goes for every other change.",
+      "Send AI a statement and it drafts a repayment plan. By default, you preview and approve every change before it’s saved. You can also make it automatic.",
     accessTitle: "You choose <mark>what AI sees</mark>",
     accessText:
       "Chat and the daily brief have separate permissions. Repayments are off by default.",
     briefText:
       "The brief is written once a day by default, and only when you open Today. You can have it update in the morning, afternoon and evening if something important has changed, up to three times a day, or only when you refresh it. It can use its own model and effort.",
     keyText:
-      "Connect OpenAI, Anthropic, DeepSeek, Kimi, GLM or a compatible service with your own API key. The key stays in the system keychain, out of backups. Requests go straight to the provider.",
+      "Connect OpenAI, Anthropic, DeepSeek, Kimi, GLM or a compatible service with your own API key. By default, the desktop app keeps the key in the system keychain, out of backups, and sends requests straight to the provider. You can use your server’s AI instead.",
     devicesTitle: "A few devices, <mark>one set of records</mark>",
     devicesText:
       "Run Nook Server on your own machine to sync your computers and phone. It’s built for one person, and the desktop app works fine without it.",
@@ -247,10 +247,10 @@ const text = {
       "Scan the invite with a new device to get an 8-digit code, then enter it on a connected one. Choose admin, edit or view access, and remove a device at any time.",
     phoneTitle: "Plan from your phone",
     phoneText:
-      "Today, Kanban, Calendar, Repayments, Notes and Whiteboard are all there, and you can read your meetings. System alerts still come from the desktop app.",
-    modelsTitle: "Separate models for Today and web chat",
+      "Today, Kanban, Calendar, Repayments, Notes and Whiteboard are all there, and you can read your meetings. AI can add to your schedule too. System alerts still come from the desktop app.",
+    modelsTitle: "A provider and model for each job",
     modelsText:
-      "The server writes Today once a day at the time you set. Web chat has its own model and key. Each stays off until you add a key.",
+      "Choose separately for chat, the daily brief, minutes and translation. Keys are encrypted on your server and never sent back to a device. The brief is written at the time you set.",
     lockTitle: "Locks when you step away",
     lockText:
       "Set a passcode and lock after 1 to 60 idle minutes, or only at launch. It covers the screen on this device and doesn’t encrypt your data.",

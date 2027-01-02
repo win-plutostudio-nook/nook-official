@@ -1,5 +1,25 @@
 [
   {
+    "version": "3.2.0",
+    "date": "2027-01-02",
+    "zh": {
+      "summary": "手机和桌面都能让 AI 查空闲时间、安排日程。",
+      "items": [
+        "更新 Nook Server 后，手机网页版可以直接创建和修改日程。AI 会收到设备当前的日期、时间和时区。",
+        "每台设备默认先确认再保存，也可选择仅自动新建或直接保存所有更改。",
+        "桌面版继续默认使用本机配置。切换到服务器后，可分别为对话、每日简报、会议翻译和纪要选择模型。"
+      ]
+    },
+    "en": {
+      "summary": "Ask AI to check availability and schedule events on your phone or desktop.",
+      "items": [
+        "Update Nook Server to create and edit events in mobile chat. AI receives your device’s current date, time and time zone.",
+        "Each device asks before saving by default. You can allow automatic creation only or apply all changes directly.",
+        "Desktop still uses your own local settings by default. Switch to server AI to use separate models for chat, daily briefs, meeting translation and minutes."
+      ]
+    }
+  },
+  {
     "version": "3.1.0",
     "date": "2026-12-31",
     "zh": {
